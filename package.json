@@ -14,7 +14,7 @@
     "@rollup/plugin-terser": "^1.1.0",
     "@rollup/plugin-typescript": "^12.4.0",
     "@tsconfig/svelte": "^5.0.9",
-    "rollup": "^4.70.2",
+    "rollup": "^4.71.1",
     "rollup-plugin-css-only": "^4.5.5",
     "rollup-plugin-livereload": "^2.0.5",
     "rollup-plugin-svelte": "^7.2.3",
